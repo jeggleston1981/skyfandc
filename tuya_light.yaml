@@ -22,17 +22,17 @@ light:
     restore_mode: ALWAYS_ON
     disabled_by_default: true
 
-# select:
-#   - id: datapoint_light_color_temperature
-#     platform: tuya
-#     tuya_id: tuyamcu
-#     name: ${light_name} Color Temperature
-#     enum_datapoint: 19
-#     options:
-#       0: 'WARM WHITE (3000K)'
-#       1: 'NATURAL WHITE (4200K)'
-#       2: 'COOL WHITE (6500K)'
-#     disabled_by_default: true
+select:
+  - id: datapoint_light_color_temperature
+    platform: tuya
+    tuya_id: tuyamcu
+    name: ${light_name} Color Temperature
+    enum_datapoint: 19
+    options:
+      2: Warm
+      1: Natural
+      0: Cool
+    disabled_by_default: true
 
 # tuya:
 #   id: tuyamcu
